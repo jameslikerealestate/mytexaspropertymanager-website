@@ -97,6 +97,13 @@ input,select{height:48px;padding:0 14px;border:1px solid var(--field);border-rad
 .tile{flex:1 1 150px;background:var(--bg);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:6px}
 .tile b{font:700 22px "Space Grotesk",sans-serif}
 .tile span{font-size:15px;color:var(--mute)}
+/* reviews */
+.reviews .wrap{max-width:900px}
+.review{margin:24px 0 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:36px 40px;box-shadow:0 20px 40px rgba(15,27,45,.06)}
+.review blockquote{margin:0 0 20px;font-size:20px;line-height:1.6;color:var(--ink)}
+.review figcaption{font-size:15px;color:var(--soft)}
+.review figcaption b{color:var(--ink)}
+@media(max-width:600px){.review{padding:26px 22px}.review blockquote{font-size:18px}}
 .faq .wrap{max-width:900px}
 details{border-bottom:1px solid var(--line);padding:20px 0}
 summary{font-size:19px;font-weight:600;cursor:pointer;min-height:28px}
@@ -238,7 +245,15 @@ footer a{color:#fff}
   </div>
 </section>
 
-<!-- OWNER REVIEWS: add this section back once real reviews arrive. -->
+<section class="sec reviews" id="reviews">
+  <div class="wrap">
+    <h2>What owners say</h2>
+    <figure class="review">
+      <blockquote>“James has managed my four properties for the past fifteen years. He’s incredibly responsive, knowledgeable, quick to fix issues, and maintains a solid group of skilled plumbers, electricians, roofers, flooring experts, cabinet installers and HVAC specialists. I highly recommend his services.”</blockquote>
+      <figcaption><b>Rick G.</b> · Property owner, California</figcaption>
+    </figure>
+  </div>
+</section>
 
 <section class="sec faq" id="faq">
   <div class="wrap">
