@@ -54,7 +54,9 @@ p{margin:0}
 .checks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .checks li{display:flex;gap:12px;align-items:flex-start}
 .checks svg{flex:none;margin-top:2px}
-.broker{font-size:14px;color:var(--soft)}
+.broker{display:flex;align-items:center;gap:16px;font-size:14px;color:var(--soft)}
+.broker img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 14px rgba(15,27,45,.15)}
+.broker strong{display:block;font-size:17px;color:var(--ink)}
 @media(max-width:600px){.hero .wrap{padding-top:40px;gap:36px}}
 
 /* form */
@@ -149,7 +151,10 @@ footer a{color:#fff}
         <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0F1B2D"/><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Thorough tenant screening and on-time owner payouts</li>
         <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0F1B2D"/><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Long-term leases and short-term rentals, one local team</li>
       </ul>
-      <p class="broker">James Like, Texas Real Estate Broker #549705</p>
+      <div class="broker">
+        <img src="/james-like.jpg" width="72" height="72" alt="James Like, broker at Rev Property Management">
+        <p><strong>James Like</strong>Texas Real Estate Broker #549705</p>
+      </div>
     </div>
 
     <div class="formcard" id="contact">
